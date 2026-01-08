@@ -1,8 +1,14 @@
-import React from 'react'
+import React from "react"
 
-const Container = () => {
+type ContainerProps = {
+  children: React.ReactNode
+}
+
+const Container = ({ children }: ContainerProps) => {
   return (
-    <div className=''>Container</div>
+    <div className="max-w-[1200px] mx-auto px-5  flex items-center justify-center m-auto">
+      {children}
+    </div>
   )
 }
 

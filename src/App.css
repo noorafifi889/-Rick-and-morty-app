@@ -1,3 +1,4 @@
+@import "tailwindcss";
 #root {
   max-width: none;   
   text-align: center;
