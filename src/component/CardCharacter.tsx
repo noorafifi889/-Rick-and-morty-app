@@ -28,18 +28,17 @@ const CardCharacter = ({
 }: CharacterProps) => {
   return (
     <motion.div
-      whileHover={{ y: -8, scale: 1.02 }}
-      transition={{ type: "spring", stiffness: 200 }}
-      style={{
-        background:
-          "linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02))",
-        borderRadius: "18px",
-        overflow: "hidden",
-        boxShadow: "0 10px 30px rgba(0,0,0,0.4)",
-        backdropFilter: "blur(8px)",
-        color: "#fff",
-      }}
-    >
+  className="w-full rounded-[18px] overflow-hidden text-white"
+  whileHover={{ y: -8, scale: 1.02 }}
+  transition={{ type: "spring", stiffness: 200 }}
+  style={{
+    background:
+      "linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02))",
+    boxShadow: "0 10px 30px rgba(0,0,0,0.4)",
+    backdropFilter: "blur(8px)",
+  }}
+>
+
       <div style={{ position: "relative" }}>
         <img
           src={image}

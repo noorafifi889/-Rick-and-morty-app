@@ -1,12 +1,19 @@
 import "./App.css";
-import Character from "./component/Character";
-import HeroSection from "./component/HeroSection";
+import { Routes, Route } from "react-router-dom"
+import Character from "./page/Character";
+import SingleCard from "./page/SingleCard";
 
 function App() {
 
   return <>
-  <HeroSection />
-  <Character/>
+
+
+    <Routes>
+      <Route path="/" element={<Character/> } />
+<Route path="/character/:id" element={<SingleCard />} />
+    </Routes>
+
+
   </>
 
 
